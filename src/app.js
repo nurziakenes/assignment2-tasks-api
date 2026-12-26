@@ -10,5 +10,7 @@ app.get('/', (req, res) => {
         variant: 0
     });
 });
+const taskRoutes = require('./routes/tasks.routes');
 
+app.use('/api/tasks', taskRoutes);
 module.exports = app;
